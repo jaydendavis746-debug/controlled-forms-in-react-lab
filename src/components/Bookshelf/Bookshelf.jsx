@@ -54,8 +54,8 @@ onChange={handleInputChange}
   </div>
  
    <div className="bookCardsDiv">
-  {books.map((book)=>(
-     <div className="bookCard">
+  {books.map((book, index)=>(
+     <div  key={index} className="bookCard">
         <h3>{book.title} </h3>
         <p> by {book.author} </p>
      </div>
